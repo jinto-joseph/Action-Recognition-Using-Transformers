@@ -47,17 +47,23 @@ Action Recognition/
 pip install -r requirements.txt
 ```
 
-### 2. Train the Model
+### 2. Dataset Setup
+1. Download UCF-101 dataset from [official source](https://www.crcv.ucf.edu/data/UCF101.php)
+2. Extract and place in `data/` folder
+3. Run `python setup_dataset.py` to split into train/val
+4. Start training with `python train.py`
+
+### 3. Train the Model
 ```bash
 python train.py
 ```
 
-### 3. Evaluate Results
+### 4. Evaluate Results
 ```bash
 python evaluate.py
 ```
 
-### 4. Test on New Videos
+### 5. Test on New Videos
 ```bash
 python inference.py --video path/to/your/video.avi
 ```
