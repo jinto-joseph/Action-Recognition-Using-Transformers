@@ -1,0 +1,10 @@
+torch
+torchvision
+torchaudio
+opencv-python
+tqdm
+wandb
+tensorboard
+rarfile
+matplotlib
+scikit-learn 
