@@ -7,4 +7,6 @@ wandb
 tensorboard
 rarfile
 matplotlib
-scikit-learn 
+scikit-learn
+seaborn
+streamlit 
