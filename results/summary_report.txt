@@ -1,0 +1,12 @@
+ACTION RECOGNITION MODEL - SUMMARY REPORT
+==================================================
+
+Overall Accuracy: 90.79%
+Best Epoch: 18
+Total Classes: 25
+Validation Samples: 858
+Best Performing Class: BoxingPunchingBag
+Worst Performing Class: Biking
+Average Class Accuracy: 90.62%
+Model Parameters: 85,817,881
+Training Device: cpu
