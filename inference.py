@@ -54,7 +54,7 @@ class ActionPredictor:
             frames = frames.to(self.device)
             outputs = self.model(frames)
             probabilities = torch.softmax(outputs, dim=1)
-            predicted_class = torch.argmax(outputs, dim=1).item()
+            predicted_class = int(torch.argmax(outputs, dim=1).item())
             confidence = probabilities[0][predicted_class].item()
         
         return {
