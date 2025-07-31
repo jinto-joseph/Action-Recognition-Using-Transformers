@@ -29,10 +29,10 @@ This table summarizes the final performance of each model. The training accuracy
 Training metrics were successfully logged to Weights & Biases. The charts below show that for both TimeSformer and VideoMAE, the training loss consistently decreased while the training accuracy consistently increased over 5 epochs, indicating a successful and stable training process.
 
 ### VideoMAE Training Progress
-![VideoMAE Training Logs](https://wandb.ai/karunyainstitute/action-recognition/runs/cibi5ogi?nw=nwuserjintojoseph)
+![VideoMAE Training Logs](Videomae.png)
 
 ### TimeSformer Training Progress
-![TimeSformer Training Logs](https://wandb.ai/karunyainstitute/action-recognition/runs/z4fn6fak?nw=nwuserjintojoseph)
+![TimeSformer Training Logs](timesformer.png)
 
 The final evaluation, including detailed confusion matrices and per-class accuracy plots, is generated and displayed within the **Gradio Dashboard** when `evaluate_and_run.py` is executed.
 
