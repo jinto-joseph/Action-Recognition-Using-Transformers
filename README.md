@@ -32,7 +32,7 @@ Training metrics were successfully logged to Weights & Biases. The charts below 
 ![VideoMAE Training Logs](Videomae.png)
 
 ### TimeSformer Training Progress
-![TimeSformer Training Logs]()
+![TimeSformer Training Logs](timesformer1.png)
 
 The final evaluation, including detailed confusion matrices and per-class accuracy plots, is generated and displayed within the **Gradio Dashboard** when `evaluate_and_run.py` is executed.
 
