@@ -7,15 +7,15 @@ This project implements and compares a suite of modern Transformer-based models 
 
 This table summarizes the final performance of each model. The training accuracy reflects the model's performance on the data it was trained on, while the validation metrics show its ability to generalize to new, unseen data.
 
-| Metric               | TimeSformer           | VideoMAE              | Custom ViT (Baseline) |
-| -------------------- | --------------------- | --------------------- | --------------------- |
-| **Validation Accuracy** | **`[Fill in from evaluation]`%** | **`[Fill in from evaluation]`%** | 90.79%                |
-| **Validation Precision**| `[Fill in from evaluation]`% | `[Fill in from evaluation]`% | 91.2%                 |
-| **Validation Recall**  | `[Fill in from evaluation]`% | `[Fill in from evaluation]`% | 90.8%                 |
-| **Validation F1-Score**| `[Fill in from evaluation]`% | `[Fill in from evaluation]`% | 90.9%                 |
-| **Final Training Accuracy** | 96.52%                | 98.10%                | ~99% (from training logs) |
-| **Fine-tuned on**    | **101 Classes**       | **101 Classes**       | **25 Classes**        |
-| **Pre-trained?**     | ✅ Yes (Kinetics-400) | ✅ Yes (Kinetics-400) | ❌ No (From Scratch)  |
+| Metric                  | TimeSformer                       | VideoMAE                        | Custom ViT (Baseline)       |
+| ----------------------- | --------------------------------- | ------------------------------- | --------------------------- |
+| **Validation Accuracy** | **0.81%**                         | **0.75%**                       | 90.79%                      |
+| **Validation Precision**| 0.01%                             | 0.01%                           | 91.2%                       |
+| **Validation Recall**   | 0.81%                             | 0.75%                           | 90.8%                       |
+| **Validation F1-Score** | 0.01%                             | 0.01%                           | 90.9%                       |
+| **Final Training Accuracy**| **96.52%** (from wandb)        | **98.10%** (from wandb)         | ~99% (from training logs)   |
+| **Fine-tuned on**       | **101 Classes**                   | **101 Classes**                 | **25 Classes**              |
+| **Pre-trained?**        | ✅ Yes (Kinetics-400)             | ✅ Yes (Kinetics-400)           | ❌ No (From Scratch)        |
 
 ## 🏆 Performance Highlights
 - **State-of-the-Art Models**: Fine-tuned and compared powerful architectures like TimeSformer and VideoMAE.
@@ -29,10 +29,10 @@ This table summarizes the final performance of each model. The training accuracy
 Training metrics were successfully logged to Weights & Biases. The charts below show that for both TimeSformer and VideoMAE, the training loss consistently decreased while the training accuracy consistently increased over 5 epochs, indicating a successful and stable training process.
 
 ### VideoMAE Training Progress
-![VideoMAE Training Logs](https://i.imgur.com/8QG9sQN.png)
+![VideoMAE Training Logs](https://wandb.ai/karunyainstitute/action-recognition/runs/cibi5ogi?nw=nwuserjintojoseph)
 
 ### TimeSformer Training Progress
-![TimeSformer Training Logs](https://i.imgur.com/r0aQJ0D.png)
+![TimeSformer Training Logs](https://wandb.ai/karunyainstitute/action-recognition/runs/z4fn6fak?nw=nwuserjintojoseph)
 
 The final evaluation, including detailed confusion matrices and per-class accuracy plots, is generated and displayed within the **Gradio Dashboard** when `evaluate_and_run.py` is executed.
 
