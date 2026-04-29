@@ -1,0 +1,65 @@
+[33m1abc649[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Removed
+[33me692bd2[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Update README.md
+[33med5b599[m Update README.md
+[33m656b038[m Update README.md
+[33m7b90fe4[m Update README.md
+[33mde97fe2[m Update README.md
+[33m5f8043d[m Update app.py
+[33mf2445d1[m Update app.py
+[33mfff3518[m Add files via upload
+[33m6e0160e[m Merge pull request #3 from karunyainnovationstudio/Optuna-Optimised
+[33mdaaed25[m[33m ([m[1;31morigin/Optuna-Optimised[m[33m)[m Update train_optuna.py
+[33m637eb63[m Merge pull request #2 from karunyainnovationstudio/Optuna
+[33ma7565f9[m[33m ([m[1;31morigin/Optuna[m[33m)[m Add files via upload
+[33m6420544[m Update timesformer_1.py
+[33mdc82c54[m Merge pull request #1 from karunyainnovationstudio/HMDB51Complete
+[33me86e79c[m Update dataset.py
+[33m9bf502e[m Add files via upload
+[33m50ebf0a[m Delete src directory
+[33mc1cac63[m Add files via upload
+[33m616b089[m Create Timesformer_Final
+[33m9d8bb2d[m Update README.md
+[33m942ad54[m Update app.py
+[33m7739128[m Update run_demo.py
+[33m0870728[m Add files via upload
+[33mbc8c1a6[m Add files via upload
+[33mdd852b6[m Update README.md
+[33m3b90769[m Add files via upload
+[33m36b64a4[m Delete timesformer.png
+[33ma2f6707[m Update README.md
+[33m1306d47[m Update README.md
+[33m7f53ab3[m Update README.md
+[33m3b66908[m Add files via upload
+[33mb09fec5[m Update README.md
+[33m4efdfc5[m Delete timesformer.png
+[33m94adc26[m Add files via upload
+[33ma4e706c[m Add files via upload
+[33m74b4e98[m Update README.md
+[33m2083e4a[m Update README.md
+[33mb066f22[m Update inference.py
+[33mfcbaabe[m Update requirements.txt
+[33m5865f23[m Add files via upload
+[33m636fa9f[m Update requirements.txt
+[33mae7967e[m Update README.md
+[33m5daf16f[m Update README.md
+[33m0d27f42[m Add files via upload
+[33mcbd6b52[m Add files via upload
+[33m5b4d790[m Add files via upload
+[33m2fcc526[m Add files via upload
+[33m524bb22[m Delete val directory
+[33md15c612[m Delete train directory
+[33mbd43973[m Delete README.md
+[33m61cd16f[m Delete train.py
+[33m6c193a8[m Delete model.py
+[33m4cc1121[m Delete dataloader.py
+[33me36d592[m Initial transformer pipeline commit
+[33mff22993[m Add files via upload
+[33mf641583[m Add files via upload
+[33md073e6e[m Add files via upload
+[33m3d729ff[m Add files via upload
+[33mc22ba6e[m Add files via upload
+[33m902a191[m Add files via upload
+[33med7b53c[m Delete train
+[33m99a0197[m Create train
+[33m8a8e8e0[m Add files via upload
+[33m36a9d64[m Create README.md
